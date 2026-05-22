@@ -1,0 +1,150 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - heading "Моніторинг повітря" [level=4] [ref=e6]
+      - generic [ref=e7]: "Оберіть місто:"
+      - button "Кривий Ріг" [ref=e27] [cursor=pointer]:
+        - generic [ref=e28]:
+          - generic [ref=e30]: Кривий Ріг
+          - img [ref=e31]
+      - button "Кривий Ріг" [ref=e8] [cursor=pointer]
+      - generic [ref=e33]: "Оновлено: 22.05.2026 11:08:18"
+      - button "Оновити дані" [ref=e9] [cursor=pointer]
+      - separator [ref=e10]
+      - generic [ref=e35]: "Статус: Шкідливо для чутливих"
+    - generic [ref=e11]:
+      - heading "Система моніторингу якості повітря" [level=2] [ref=e12]
+      - tablist [ref=e13]:
+        - tab "Огляд" [ref=e15] [cursor=pointer]
+        - tab "Деталі" [ref=e17] [cursor=pointer]
+        - tab "Історія" [ref=e19] [cursor=pointer]
+        - tab "Прогноз" [ref=e21] [cursor=pointer]
+        - tab "Карта" [active] [ref=e23] [cursor=pointer]
+      - generic:
+        - tabpanel
+      - generic [ref=e37]:
+        - 'heading "Прогноз якості повітря: Кривий Ріг" [level=4] [ref=e316]'
+        - generic [ref=e193]:
+          - img:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: May 232026
+                  - generic:
+                    - generic: May 24
+                  - generic:
+                    - generic: May 25
+                  - generic:
+                    - generic: May 26
+                - generic:
+                  - generic:
+                    - generic: "0"
+                  - generic:
+                    - generic: "5"
+                  - generic:
+                    - generic: "10"
+                  - generic:
+                    - generic: "15"
+                  - generic:
+                    - generic: "20"
+          - img:
+            - generic:
+              - generic:
+                - generic: "Прогноз PM2.5: Кривий Ріг"
+              - generic:
+                - generic: Дата
+              - generic:
+                - generic: PM2.5 (мкг/м³)
+          - toolbar [ref=e207]:
+            - button "Download plot as a PNG" [ref=e209] [cursor=pointer]:
+              - img [ref=e210]
+            - generic [ref=e212]:
+              - button "Zoom" [ref=e213] [cursor=pointer]:
+                - img [ref=e214]
+              - button "Pan" [ref=e216] [cursor=pointer]:
+                - img [ref=e217]
+              - button "Box Select" [ref=e219] [cursor=pointer]:
+                - img [ref=e220]
+              - button "Lasso Select" [ref=e222] [cursor=pointer]:
+                - img [ref=e223]
+            - generic [ref=e225]:
+              - button "Zoom in" [ref=e226] [cursor=pointer]:
+                - img [ref=e227]
+              - button "Zoom out" [ref=e229] [cursor=pointer]:
+                - img [ref=e230]
+              - button "Autoscale" [ref=e232] [cursor=pointer]:
+                - img [ref=e233]
+              - button "Reset axes" [ref=e235] [cursor=pointer]:
+                - img [ref=e236]
+            - link "plotly-logomark" [ref=e239] [cursor=pointer]:
+              - /url: https://plotly.com/
+              - img "plotly-logomark" [ref=e240]
+          - img
+        - heading "Точність моделі" [level=5] [ref=e317]
+        - generic [ref=e321]:
+          - img:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: −1
+                  - generic:
+                    - generic: "0"
+                  - generic:
+                    - generic: "1"
+                  - generic:
+                    - generic: "2"
+                  - generic:
+                    - generic: "3"
+                  - generic:
+                    - generic: "4"
+                  - generic:
+                    - generic: "5"
+                  - generic:
+                    - generic: "6"
+                - generic:
+                  - generic:
+                    - generic: −1
+                  - generic:
+                    - generic: "0"
+                  - generic:
+                    - generic: "1"
+                  - generic:
+                    - generic: "2"
+                  - generic:
+                    - generic: "3"
+                  - generic:
+                    - generic: "4"
+          - img:
+            - generic:
+              - generic:
+                - generic: Недостатньо даних для порівняння
+          - toolbar [ref=e335]:
+            - button "Download plot as a PNG" [ref=e337] [cursor=pointer]:
+              - img [ref=e338]
+            - generic [ref=e340]:
+              - button "Zoom" [ref=e341] [cursor=pointer]:
+                - img [ref=e342]
+              - button "Pan" [ref=e344] [cursor=pointer]:
+                - img [ref=e345]
+            - generic [ref=e347]:
+              - button "Zoom in" [ref=e348] [cursor=pointer]:
+                - img [ref=e349]
+              - button "Zoom out" [ref=e351] [cursor=pointer]:
+                - img [ref=e352]
+              - button "Autoscale" [ref=e354] [cursor=pointer]:
+                - img [ref=e355]
+              - button "Reset axes" [ref=e357] [cursor=pointer]:
+                - img [ref=e358]
+            - link "plotly-logomark" [ref=e361] [cursor=pointer]:
+              - /url: https://plotly.com/
+              - img "plotly-logomark" [ref=e362]
+          - img
+        - heading "Прогноз на завтра" [level=5] [ref=e375]
+        - alert [ref=e376]: Недостатньо даних для прогнозу (потрібно ≥48 точок історії). Дані накопичуються автоматично.
+      - contentinfo [ref=e24]:
+        - separator [ref=e25]
+        - paragraph [ref=e77]: "Місцеві новини: Сьогодні рано-вранці з висоти 10 кілометрів упав і розбився борт президента Білорусії. Чи був на борту Олександр Лукашенко, поки що невідомо, але сподіваємося на краще."
+  - contentinfo
+  - img [ref=e187]
